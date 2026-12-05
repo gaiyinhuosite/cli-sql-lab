@@ -1,0 +1,46 @@
+name: Bug report
+description: Report a broken exercise, grader result, or install failure.
+title: "bug: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Security issues belong in GitHub private vulnerability reporting (Security → Report a vulnerability), not in a public issue.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What did you run, and what did you see?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: input
+    id: exercise
+    attributes:
+      label: Exercise id
+      description: For example linux/01-list-names. Leave blank if this is not about one exercise.
+      placeholder: linux/01-list-names
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `lab --version`.
+      placeholder: cli-sql-lab 0.1.0
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: OS and Python
+      placeholder: Ubuntu 24.04, Python 3.12
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else

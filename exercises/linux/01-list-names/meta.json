@@ -1,0 +1,11 @@
+{
+  "id": "linux/01-list-names",
+  "kind": "linux",
+  "track": "beginner",
+  "minutes": 2,
+  "title_zh": "列出非隐藏条目",
+  "title_en": "List non-hidden names",
+  "timeout_sec": 2,
+  "order_sensitive": true,
+  "compare": "lines"
+}

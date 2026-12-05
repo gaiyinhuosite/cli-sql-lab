@@ -1,0 +1,11 @@
+{
+  "id": "linux/05-cut-column",
+  "kind": "linux",
+  "track": "practice",
+  "minutes": 3,
+  "title_zh": "取出 CSV 一列",
+  "title_en": "Cut a CSV column",
+  "timeout_sec": 2,
+  "order_sensitive": true,
+  "compare": "lines"
+}

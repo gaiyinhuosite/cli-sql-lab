@@ -1,0 +1,11 @@
+{
+  "id": "sql/02-cheap-books",
+  "kind": "sql",
+  "track": "beginner",
+  "minutes": 2,
+  "title_zh": "较低价格的书",
+  "title_en": "Lower-priced books",
+  "timeout_sec": 2,
+  "order_sensitive": true,
+  "schema": "../schema.sql"
+}

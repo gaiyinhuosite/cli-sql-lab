@@ -1,0 +1,11 @@
+{
+  "id": "sql/04-sales-totals",
+  "kind": "sql",
+  "track": "beginner",
+  "minutes": 3,
+  "title_zh": "统计销量",
+  "title_en": "Sales totals",
+  "timeout_sec": 2,
+  "order_sensitive": true,
+  "schema": "../schema.sql"
+}

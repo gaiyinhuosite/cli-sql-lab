@@ -1,0 +1,11 @@
+{
+  "id": "linux/06-unique-names",
+  "kind": "linux",
+  "track": "practice",
+  "minutes": 3,
+  "title_zh": "名字去重排序",
+  "title_en": "Unique sorted names",
+  "timeout_sec": 2,
+  "order_sensitive": true,
+  "compare": "lines"
+}

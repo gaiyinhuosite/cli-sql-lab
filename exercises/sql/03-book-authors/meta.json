@@ -1,0 +1,11 @@
+{
+  "id": "sql/03-book-authors",
+  "kind": "sql",
+  "track": "beginner",
+  "minutes": 3,
+  "title_zh": "书与作者",
+  "title_en": "Books and authors",
+  "timeout_sec": 2,
+  "order_sensitive": true,
+  "schema": "../schema.sql"
+}

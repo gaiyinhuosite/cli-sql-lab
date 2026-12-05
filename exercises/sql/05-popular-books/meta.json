@@ -1,0 +1,11 @@
+{
+  "id": "sql/05-popular-books",
+  "kind": "sql",
+  "track": "practice",
+  "minutes": 3,
+  "title_zh": "畅销书",
+  "title_en": "Popular books",
+  "timeout_sec": 2,
+  "order_sensitive": true,
+  "schema": "../schema.sql"
+}

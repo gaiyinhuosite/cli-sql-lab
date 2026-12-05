@@ -1,0 +1,11 @@
+{
+  "id": "linux/02-slice-lines",
+  "kind": "linux",
+  "track": "beginner",
+  "minutes": 2,
+  "title_zh": "截取日志行",
+  "title_en": "Slice a log",
+  "timeout_sec": 2,
+  "order_sensitive": true,
+  "compare": "lines"
+}

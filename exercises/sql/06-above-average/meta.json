@@ -1,0 +1,11 @@
+{
+  "id": "sql/06-above-average",
+  "kind": "sql",
+  "track": "practice",
+  "minutes": 4,
+  "title_zh": "高于均价",
+  "title_en": "Above average price",
+  "timeout_sec": 2,
+  "order_sensitive": true,
+  "schema": "../schema.sql"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "linux/04-count-data",
+  "kind": "linux",
+  "track": "beginner",
+  "minutes": 3,
+  "title_zh": "统计关键词",
+  "title_en": "Count a keyword",
+  "timeout_sec": 2,
+  "order_sensitive": true,
+  "compare": "integer"
+}
